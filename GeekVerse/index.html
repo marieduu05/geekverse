@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeekVerse | Universo Geek</title>
+
+    <style>
+        /* ESTILO GERAL */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0b0b14;
+            color: white;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* CABEÇALHO */
+        header {
+            background-color: #141420;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 1px solid #29293b;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #a970ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #b77aff;
+        }
+
+        /* BANNER PRINCIPAL */
+        .banner {
+            padding: 100px 8%;
+            text-align: center;
+            background:
+                linear-gradient(rgba(11, 11, 20, 0.8),
+                rgba(11, 11, 20, 0.9)),
+                url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .banner h1 {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+
+        .banner h1 span {
+            color: #a970ff;
+        }
+
+        .banner p {
+            color: #ccccd8;
+            font-size: 18px;
+            max-width: 650px;
+            margin: 0 auto 30px;
+            line-height: 1.6;
+        }
+
+        .botao {
+            display: inline-block;
+            background-color: #8b42ed;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background-color: #a96aff;
+            transform: scale(1.05);
+        }
+
+        /* CATEGORIAS */
+        .categorias {
+            padding: 60px 8%;
+        }
+
+        .titulo {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .subtitulo {
+            text-align: center;
+            color: #aaaab8;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #171725;
+            border: 1px solid #29293b;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #9d5cff;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #b77aff;
+            padding: 18px 18px 10px;
+        }
+
+        .card p {
+            color: #c4c4cf;
+            padding: 0 18px 20px;
+            line-height: 1.5;
+        }
+
+        /* CURIOSIDADES */
+        .curiosidades {
+            background-color: #151522;
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .curiosidades h2 {
+            margin-bottom: 25px;
+            color: #b77aff;
+        }
+
+        .curiosidades p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+            color: #d1d1dc;
+        }
+
+        /* RODAPÉ */
+        footer {
+            padding: 25px;
+            text-align: center;
+            background-color: #0a0a11;
+            color: #888899;
+            border-top: 1px solid #29293b;
+        }
+
+        footer span {
+            color: #a970ff;
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 8px;
+                display: inline-block;
+            }
+
+            .banner h1 {
+                font-size: 36px;
+            }
+
+            .banner {
+                padding: 70px 6%;
+            }
+
+            .titulo {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">GeekVerse</div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#curiosidades">Curiosidades</a>
+        </nav>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner" id="inicio">
+        <h1>Explore o universo <span>Geek</span></h1>
+
+        <p>
+            Descubra um mundo de games, filmes, animes, tecnologia
+            e tudo o que faz parte da cultura geek.
+        </p>
+
+        <a href="#categorias" class="botao">Explorar universo</a>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <section class="categorias" id="categorias">
+
+        <h2 class="titulo">Universo Geek</h2>
+
+        <p class="subtitulo">
+            Explore seus universos favoritos.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="./assets/images/pexels-a-darmel-7862266.jpg" alt="Controle de videogame">
+                <h3>Games</h3>
+                <p>Conheça jogos, consoles, lançamentos e o mundo dos videogames.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=80" alt="Cinema">
+                <h3>Filmes e Séries</h3>
+                <p>Explore histórias, personagens, universos cinematográficos e séries.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=80" alt="Ilustração de anime">
+                <h3>Animes</h3>
+                <p>Descubra aventuras, personagens e histórias do universo japonês.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=700&q=80" alt="Histórias em quadrinhos">
+                <h3>Quadrinhos</h3>
+                <p>Heróis, vilões e histórias incríveis em páginas ilustradas.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80" alt="Tecnologia e computador">
+                <h3>Tecnologia</h3>
+                <p>Novidades tecnológicas, inteligência artificial e inovação digital.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" alt="Espaço e universo">
+                <h3>Ficção Científica</h3>
+                <p>Viaje por mundos futuristas, espaço, robôs e novas galáxias.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CURIOSIDADES -->
+    <section class="curiosidades" id="curiosidades">
+
+        <h2>Você sabia?</h2>
+
+        <p>
+            A cultura geek surgiu ligada ao interesse por ficção científica,
+            tecnologia e histórias fantásticas. Com o passar do tempo, ela se
+            expandiu e passou a reunir fãs de games, animes, filmes,
+            quadrinhos, RPG e diversas outras áreas. Hoje, esse universo
+            faz parte da cultura popular e conecta pessoas do mundo inteiro.
+        </p>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Projeto <span>GeekVerse</span> | Cultura Geek © 2026</p>
+        <p>Desenvolvido para atividade de Linguagem de Marcação</p>
+    </footer>
+
+</body>
+</html>
